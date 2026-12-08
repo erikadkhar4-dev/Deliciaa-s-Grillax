@@ -582,3 +582,4 @@ a:focus-visible, button:focus-visible{
   position:absolute; top:22px; right:26px; background:none; border:none;
   color:var(--cream); font-size:1.6rem; cursor:pointer;
 }
+.reveal{opacity:1 !important;transform:none !important}
